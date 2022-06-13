@@ -1,7 +1,7 @@
-git을 사용하는 이유 
+Git을 사용하는 이유 
 : 형상유지 , 버전관리 , 다른 사람들과 협력 프로젝트 진행시 유용하게 사용 가능 
 
-git 연동 방법
+Git 연동 방법
 
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
@@ -17,7 +17,7 @@ $ git config --global user.email johndoe@example.com
 - git add . - > 변경내용  스테이징 추가 
 - git commit -m "message" - > 스테이징 커밋 
 
-# git 병합 방법
+# Git 병합 방법
 
 커맨드 :" $ git merge <commit> " 
 
