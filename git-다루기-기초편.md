@@ -21,7 +21,4 @@ $ git config --global user.email johndoe@example.com
 
 커맨드 :" $ git merge <commit> " 
 
-* 다른 branch 에서 작업한 결과물을 master 또는 다른 branch로 변경하는법 *
-- 병합할 branch 로 이동한다 ( git checkout <브랜치 이름> )
-- 해당 branch 에서 $ git merge <업데이트한 branch 이름 >  을 친다.
 
