@@ -17,7 +17,7 @@ $ git config --global user.email johndoe@example.com
 - git add . - > 변경내용  스테이징 추가 
 - git commit -m "message" - > 스테이징 커밋 
 
-git 병합 방법
+# git 병합 방법
 
 커맨드 :" $ git merge <commit> " 
 
