@@ -16,5 +16,12 @@ $ git config --global user.email johndoe@example.com
 - git log : 로그 보기
 - git add . - > 변경내용  스테이징 추가 
 - git commit -m "message" - > 스테이징 커밋 
-- git push -> 내보내기 
-- git pull -> 가져오기 
+
+git 병합 방법
+
+커맨드 :" $ git merge <commit> " 
+
+* 다른 branch 에서 작업한 결과물을 master 또는 다른 branch로 변경하는법 *
+- 병합할 branch 로 이동한다 ( git checkout <브랜치 이름> )
+- 해당 branch 에서 $ git merge <업데이트한 branch 이름 >  을 친다.
+
